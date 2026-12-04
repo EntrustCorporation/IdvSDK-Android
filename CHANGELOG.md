@@ -1,3 +1,33 @@
+## 100.20.0
+
+### Added
+
+- Web module screens now show custom translations listed in the entrust.identity.verification.custom.translations array. Native screens use them too.
+
+### Changed
+
+- The SDK's kotlinx.serialization consumer keep rules now apply only to SDK classes. Before, they also kept every serializer of your app and its other libraries, so R8 could not remove or obfuscate them.
+- Stopped publishing per-module and per-language translation artifacts. Only `translations-full` is published.
+
+### Fixed
+
+- Improved Motion accessibility: TalkBack focus now consistently moves to the camera view when the capture screen opens and when recording starts, instead of staying on the Back button or being lost, so the first instruction is no longer missed.
+- Fixed a crash (java.lang.VerifyError in FaceDetectorTflite) when starting Motion in some minified host apps.
+- The "Suggested countries", "Supported countries" and "Results" list headers in the country selection are now announced as headings by TalkBack.
+- The close (X) button on the country selection screen is now announced as "Exit" instead of "Back" by TalkBack.
+- Show the NFC "Unsupported device" screen before document capture when NFC is required and the device does not support NFC
+- Fixed a crash when starting a Studio workflow whose document task is configured with document types unknown to the SDK. Unsupported document types are now skipped.
+- Fixed translation overrides from a previous SDK session being shown when the SDK is started again in the same app session with different overrides.
+- Fixed the SDK getting stuck on the uploading screen when the host app process was recreated and the integrator callbacks were no longer available. The flow now continues without calling onMedia, and a biometric token request or storage finishes with an error through onError.
+- Fixed a memory leak where finished SDK screens stayed in memory after the flow ended.
+- NFC: a chip read that misses a mandatory data group (DG1, DG2 or SOD) now shows the NFC error screen instead of ending the flow with "Generic flow error due to unknown error type".
+- A generic error caused by an exception with no message now includes the exception class name.
+- A web module bootstrap error now includes the WebView package and version.
+- A web module whose bridge never answers now fails after 60 seconds instead of showing a blank screen.
+- A web module that fails to load in the background now fails only when the flow reaches it.
+- A WebView renderer crash or low-memory kill no longer kills the SDK process; the flow ends with a clear error instead.
+- When the SDK process ends without a result, the error is now "SDK ended without a result, its process was probably killed or crashed" instead of "Unexpected result code 0".
+
 ## 100.19.1
 
 ### Fixed

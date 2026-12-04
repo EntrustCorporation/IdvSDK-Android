@@ -1,16 +1,16 @@
 # SDK Size — Android (arm64-v8a)
 
-_Generated on 2026-11-26 · SDK version: 100.19.1_
+_Generated on 2026-12-04 · SDK version: 100.20.0_
 
 ## Individual Module Impacts
 
 | Package | Base | Size Increase Android (arm64) (Package − Base) |
 |---------|------|------------------------------------------------|
-| Core | Sample Native App (not using Compose UI) | 1.96 MB |
+| Core | Sample Native App (not using Compose UI) | 1.97 MB |
 | Welcome | Core | 0.86 MB |
 | Face Photo | Core | 1.21 MB |
 | Face Motion | Core | 3.34 MB |
-| Document | Core | 3.84 MB |
+| Document | Core | 3.85 MB |
 | Face Motion | Core + Document | 0.37 MB |
 | NFC | Core + Document | 0.62 MB |
 | Biometric Token | Core | 0.86 MB |
@@ -29,12 +29,12 @@ The table above measures each module in isolation, which does not show the cost 
 
 | Combination | Size Increase Android (arm64) (Combination − Core) |
 |-------------|----------------------------------------------------|
-| Core | — (baseline, 1.96 MB total) |
-| Core + Document | 3.84 MB |
-| Core + Document + Face Photo | 3.88 MB |
-| Core + Document + Face Motion | 4.21 MB |
-| Core + Document + NFC | 4.46 MB |
-| Core + Document + NFC + Face Photo | 4.50 MB |
+| Core | — (baseline, 1.97 MB total) |
+| Core + Document | 3.85 MB |
+| Core + Document + Face Photo | 3.89 MB |
+| Core + Document + Face Motion | 4.22 MB |
+| Core + Document + NFC | 4.47 MB |
+| Core + Document + NFC + Face Photo | 4.51 MB |
 | Core + Document + NFC + Face Motion | 4.83 MB |
 
 > **Note on shared dependencies**
