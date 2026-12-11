@@ -1,3 +1,21 @@
+## 100.21.0
+
+### Changed
+
+- The SDK now refuses plain `http://` requests and HTTPS to HTTP redirects. A branding logo set with an `http://` URL in `Theme.branding.logo` is no longer shown. See the migration guide.
+
+### Fixed
+
+- Fixed recording document video when Document Report: Video product is not enabled
+- Keep the warning and info icons aligned with the first line of their message when the system font size is increased. The icons now scale with the text in the document capture live feedback, the NFC PIN helper text, banners and the icon lists on intro screens (Document, Face, Motion, NFC settings and permission screens).
+- Fix TalkBack reading the raw `<link href="...">` markup, including the full URL, for links in list items (e.g. the document intro tips). TalkBack now reads the link label and offers the link through its actions menu. Text containing a link (e.g. a subtitle) is now focusable by TalkBack and exposes the link once.
+- The exit button in the exit confirmation dialog now uses its own translation key (`generic.exit_sdk_dialog_button`) instead of sharing `generic.exit` with the exit button in the top bar. Customising the dialog button text no longer changes what TalkBack announces for the top bar exit button.
+- The JavaScript bridge for Web modules now only accepts calls from the SDK's own page
+- Increase the touch target of the country rows on the country selection screen to at least 48 dp when country flags are hidden.
+- Increase the touch target of the previous and next arrows in the document capture help carousel to at least 48 dp. The arrows keep their visible size.
+- The Allow camera access screen no longer shows the Back and Exit buttons, whatever the `navigation` configuration, as on iOS. All other screens keep the configured navigation bar.
+- Fixed the 'Scan your ID' screen illustration missing its background container, matching iOS.
+
 ## 100.20.0
 
 ### Added
